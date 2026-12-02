@@ -9,7 +9,7 @@ IT Manager · Systems Developer · IT Infrastructure & Cybersecurity · ISO 2700
 | System | What it does | الوصف |
 |---|---|---|
 | [Sanad](https://hossam.tech/sanad/) | Law office management | إدارة مكاتب المحاماة |
-| [SanQ](https://hossam.tech/SanQ/) | Smart queue management | نظام الطابور الذكي |
+| [SanQ](https://hossam.tech/SanQ/) | Smart queue management | نظام الطابور الرقمي الذكي |
 | [Imara](https://hossam.tech/bms/) | Residential building accounts | إدارة حسابات المباني |
 | [Sail](https://hossam.tech/sail/) | Customs clearance management | إدارة التخليص الجمركي |
 | [Sellora](https://hossam.tech/sellora/) | Wholesale sales management | إدارة مبيعات الجملة |
